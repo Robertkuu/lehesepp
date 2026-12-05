@@ -1,19 +1,36 @@
-import { ClockIcon } from "@phosphor-icons/react/dist/ssr";
+import { ArrowRightIcon } from "@phosphor-icons/react/dist/ssr";
 import type { Dictionary } from "@/i18n";
-import { ProcessLine } from "@/components/process/ProcessLine";
+
+const looks = ["", "ls-card-ink", "ls-card-mint"];
 
 export function Process({ dict }: { dict: Dictionary }) {
   const p = dict.process;
   return (
-    <section id="protsess" aria-labelledby="protsess-title" className="mx-auto max-w-[1400px] px-4 py-20 sm:px-6 lg:px-10 lg:py-28">
-      <h2 id="protsess-title" className="font-display text-[clamp(2.25rem,6vw,4rem)] font-extrabold leading-[0.95] tracking-[-0.035em] text-balance">
-        {p.title}
-      </h2>
-      <p className="mt-6 flex w-fit items-center gap-2.5 rounded-[var(--radius-frame)] bg-leaf px-3.5 py-2 text-base font-semibold text-on-leaf">
-        <ClockIcon size={20} weight="bold" aria-hidden="true" />
-        {p.time}
-      </p>
-      <ProcessLine steps={p.steps} />
+    <section id="protsess" aria-labelledby="protsess-title" className="ls-ghost" data-word={dict.ghost.process}>
+      <div className="ls-wrap">
+        <div className="ls-dot" />
+        <h2 id="protsess-title" className="ls-title">
+          {p.title}
+        </h2>
+        <p className="ls-lead">{p.time}</p>
+        <ol className="ls-steps">
+          {p.steps.map((s, i) => (
+            <li key={s.title} className={`ls-card ${looks[i % looks.length]}`}>
+              <div className="ls-step-n" aria-hidden="true">
+                {String(i + 1).padStart(2, "0")}
+              </div>
+              <h3>{s.title}</h3>
+              <p>{s.body}</p>
+            </li>
+          ))}
+        </ol>
+        <a href="#kontakt" className="ls-cta-bar">
+          {p.cta}
+          <span className="ls-arrow">
+            <ArrowRightIcon size={26} weight="bold" aria-hidden="true" />
+          </span>
+        </a>
+      </div>
     </section>
   );
 }

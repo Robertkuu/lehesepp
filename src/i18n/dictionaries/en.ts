@@ -11,6 +11,8 @@ export const en: Dictionary = {
     ogAlt: "Lehesepp: websites for businesses in Estonia",
     serviceType: "Website design",
   },
+  // Giant pale words behind each home section heading.
+  ghost: { pricing: "Prices", samples: "Work", process: "Process", faq: "FAQ" },
   nav: {
     label: "Main menu",
     home: "Lehesepp home",
@@ -35,6 +37,7 @@ export const en: Dictionary = {
   process: {
     title: "How does it work?",
     time: "Ready in 1–2 weeks",
+    cta: "Let's start your website",
     steps: [
       {
         title: "We talk about what you need",
@@ -58,6 +61,8 @@ export const en: Dictionary = {
   },
   samples: {
     title: "Our work",
+    prev: "Previous project",
+    next: "Next project",
     work: [
       {
         name: "Silver Rehvid",

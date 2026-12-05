@@ -13,6 +13,8 @@ export const et = {
     ogAlt: "Lehesepp: kodulehed Eesti ettevõtetele",
     serviceType: "Kodulehe tegemine",
   },
+  // Giant pale words behind each home section heading.
+  ghost: { pricing: "Hinnad", samples: "Tööd", process: "Protsess", faq: "KKK" },
   nav: {
     label: "Põhimenüü",
     home: "Lehesepa avalehele",
@@ -37,6 +39,7 @@ export const et = {
   process: {
     title: "Kuidas see käib?",
     time: "Valmis 1–2 nädalaga",
+    cta: "Alustame Teie lehega",
     steps: [
       {
         title: "Räägime läbi, mida vajate",
@@ -60,6 +63,8 @@ export const et = {
   },
   samples: {
     title: "Tehtud tööd",
+    prev: "Eelmine töö",
+    next: "Järgmine töö",
     work: [
       {
         name: "Silver Rehvid",

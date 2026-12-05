@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
-/* Kavand: paper, ink, one leaf green. Light is the default; dark follows the OS. */
+/* Paper, ink, one leaf green. Light only: the home page look has no dark variant. */
 :root {
-  --paper: #f1f3ee;
+  --paper: #f6f6f4;
   --paper-2: #e6eae3;
   --paper-3: #dce2d8;
   --ink: #0e1510;
@@ -17,26 +17,6 @@
   --focus: #17703a;
   --danger: #b42318;
   color-scheme: light;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #0c110e;
-    --paper-2: #131a15;
-    --paper-3: #1a231d;
-    --ink: #e8ece5;
-    --ink-2: #bcc6be;
-    --line: rgb(232 236 229 / 0.12);
-    --line-strong: rgb(232 236 229 / 0.38);
-    --leaf: #45c46b;
-    --leaf-hover: #55cf79;
-    --leaf-ink: #6fd88e;
-    --on-leaf: #0c110e;
-    --on-leaf-2: #133a20;
-    --focus: #6fd88e;
-    --danger: #ff8a7a;
-    color-scheme: dark;
-  }
 }
 
 @theme inline {

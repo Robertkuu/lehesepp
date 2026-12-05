@@ -18,7 +18,7 @@ export function HomePage({ locale }: { locale: Locale }) {
       <JsonLd locale={locale} />
       <Header locale={locale} dict={dict} />
       <main id="sisu">
-        <Hero dict={dict} />
+        <Hero dict={dict} locale={locale} />
         <Pricing dict={dict} locale={locale} />
         <Samples dict={dict} />
         <Process dict={dict} />
