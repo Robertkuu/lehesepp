@@ -84,7 +84,7 @@ export const en: Dictionary = {
     items: [
       {
         q: "How much does a website cost?",
-        a: `Basic starts at ${from}. The Pro price depends on what you need, such as booking or several languages. The quote is free.`,
+        a: `Basic starts at ${from}. The Pro price depends on what you need, such as booking. The quote is free.`,
       },
       {
         q: "Do I have to pay up front?",

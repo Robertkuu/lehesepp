@@ -86,7 +86,7 @@ export const et = {
     items: [
       {
         q: "Kui palju koduleht maksab?",
-        a: `Põhipakett maksab alates ${from}. Pro hind oleneb sellest, mida vaja on, näiteks broneerimine või mitu keelt. Pakkumise teeme tasuta.`,
+        a: `Põhipakett maksab alates ${from}. Pro hind oleneb sellest, mida vaja on, näiteks broneerimine. Pakkumise teeme tasuta.`,
       },
       {
         q: "Kas pean ette maksma?",
