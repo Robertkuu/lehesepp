@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
 import { absoluteUrl, routes } from "@/i18n/config";
-import { industries, industryPath } from "@/content/industries";
 
 export const dynamic = "force-static";
 
@@ -8,7 +7,7 @@ export const dynamic = "force-static";
 const lastModified = new Date();
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages: MetadataRoute.Sitemap = (Object.keys(routes) as (keyof typeof routes)[]).flatMap((key) =>
+  return (Object.keys(routes) as (keyof typeof routes)[]).flatMap((key) =>
     (["et", "en"] as const).map((locale) => ({
       url: absoluteUrl(routes[key][locale]),
       lastModified,
@@ -23,12 +22,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     })),
   );
-  // Estonian-only industry pages.
-  const industryPages: MetadataRoute.Sitemap = industries.map((i) => ({
-    url: absoluteUrl(industryPath(i.slug)),
-    lastModified,
-    changeFrequency: "monthly" as const,
-    priority: 0.8,
-  }));
-  return [...pages, ...industryPages];
 }

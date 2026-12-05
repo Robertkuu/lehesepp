@@ -4,7 +4,7 @@ import { routes, otherLocale, type Locale } from "@/i18n/config";
 import { Logo } from "@/components/Logo";
 import { ButtonLink } from "@/components/ui/Button";
 
-/** route: the page's key in `routes`, or null for a page without a translation (e.g. industry pages).
+/** route: the page's key in `routes`, or null for a page without a translation.
  *  localContact: the page has its own #kontakt section. */
 export function Header({
   locale,

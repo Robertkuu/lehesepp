@@ -1,10 +1,9 @@
 // /llms.txt and /llms-full.txt: the site's facts in Markdown for AI assistants.
-// Built from the same dictionaries, prices and industry pages as the site, so they never drift.
+// Built from the same dictionaries and prices as the site, so they never drift.
 
 import { absoluteUrl, routes, siteUrl, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n";
 import { formatPrice, packages, prices, type PackageKey } from "@/content/pricing";
-import { industries, industryPath } from "@/content/industries";
 import { site } from "@/lib/site";
 
 const order: PackageKey[] = ["basic", "pro"];
@@ -15,7 +14,6 @@ const text = {
     packages: "Paketid ja hinnad",
     process: "Kuidas see käib",
     faq: "Korduma kippuvad küsimused",
-    industries: "Valdkondade lehed",
     contact: "Kontakt",
     email: "E-post",
     phone: "Telefon",
@@ -29,7 +27,6 @@ const text = {
     packages: "Packages and prices",
     process: "How it works",
     faq: "Frequently asked questions",
-    industries: "Industry pages",
     contact: "Contact",
     email: "Email",
     phone: "Phone",
@@ -74,9 +71,6 @@ function section(locale: Locale, full: boolean) {
   ];
   if (full) {
     lines.push(`### ${t.faq}`, "", ...d.faq.items.flatMap((f) => [`**${f.q}**`, f.a, ""]));
-  }
-  if (locale === "et") {
-    lines.push(`### ${t.industries}`, "", ...industries.map((i) => `- [${i.metaTitle}](${absoluteUrl(industryPath(i.slug))}): ${i.lead}`), "");
   }
   lines.push(
     `### ${t.contact}`,

@@ -15,7 +15,6 @@ npm run dev
 - Copy: `src/i18n/dictionaries/et.ts` (Estonian, source) and `en.ts`. Every visible string is there.
 - Business facts (email, phone): `src/lib/site.ts`
 - Prospect previews (`/eelvaade/<slug>`, noindex, unlinked): `src/content/previews.ts`
-- Industry landing pages (`/kodulehe-tegemine-…`, Estonian only): `src/content/industries.ts`
 - Visit statistics (Umami, cookieless): `src/lib/analytics.ts`
 - Form submit handler (Formspree): `src/lib/submitQuote.ts`
 - Design system: `DESIGN.md`
