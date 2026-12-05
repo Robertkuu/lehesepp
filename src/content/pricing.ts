@@ -35,7 +35,7 @@ export const packages: Record<Locale, Record<PackageKey, PackageText>> = {
   et: {
     basic: {
       name: "Põhipakett",
-      description: "Kõik, mida väike ettevõte kodulehelt vajab, et kliendid Teid üles leiaksid ja ühendust võtaksid.",
+      description: "Kõik, mida ettevõte kodulehelt vajab, et kliendid Teid üles leiaksid ja ühendust võtaksid.",
       priceLabel: "alates",
       badge: "Enim valitud",
       features: [

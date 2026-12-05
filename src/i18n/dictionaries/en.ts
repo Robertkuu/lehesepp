@@ -7,7 +7,7 @@ export const en: Dictionary = {
   meta: {
     title: "Website design for businesses in Estonia | Lehesepp",
     description:
-      `Lehesepp builds websites for small businesses in Estonia from ${from}: texts, photos and design included, ready in 1–2 weeks. You pay only when you like the site.`,
+      `Lehesepp builds websites for businesses in Estonia from ${from}: texts, photos and design included, ready in 1–2 weeks. You pay only when you like the site.`,
     ogAlt: "Lehesepp: websites for businesses in Estonia",
     serviceType: "Website design",
   },
@@ -27,7 +27,7 @@ export const en: Dictionary = {
   hero: {
     title: "A website for your business",
     from: "from",
-    sub: "Lehesepp builds websites for small businesses in Estonia. Texts, photos and design are included, and the site is ready in 1–2 weeks. You see a preview first, and only then do you decide.",
+    sub: "Lehesepp builds websites for businesses in Estonia. Texts, photos and design are included, and the site is ready in 1–2 weeks. You see a preview first, and only then do you decide.",
     cta: "Get a quote",
     secondary: "See prices",
     points: ["Ready in 1–2 weeks", "You pay only when you like the site"],
@@ -140,7 +140,7 @@ export const en: Dictionary = {
     },
   },
   footer: {
-    tagline: "Websites for small businesses in Estonia.",
+    tagline: "Websites for businesses in Estonia.",
     privacy: "Privacy policy",
     rights: "All rights reserved.",
     regCode: "reg. code",

@@ -9,7 +9,7 @@ export const et = {
   meta: {
     title: "Kodulehe tegemine ettevõtetele | Lehesepp",
     description:
-      `Teeme kodulehti Eesti väikeettevõtetele alates ${from}. Tekstid, pildid ja kujundus on hinnas ning leht on valmis 1–2 nädalaga. Maksate alles siis, kui leht sobib.`,
+      `Teeme kodulehti Eesti ettevõtetele alates ${from}. Tekstid, pildid ja kujundus on hinnas ning leht on valmis 1–2 nädalaga. Maksate alles siis, kui leht sobib.`,
     ogAlt: "Lehesepp: kodulehed Eesti ettevõtetele",
     serviceType: "Kodulehe tegemine",
   },
@@ -142,7 +142,7 @@ export const et = {
     },
   },
   footer: {
-    tagline: "Kodulehed Eesti väikeettevõtetele.",
+    tagline: "Kodulehed Eesti ettevõtetele.",
     privacy: "Privaatsuspoliitika",
     rights: "Kõik õigused kaitstud.",
     regCode: "registrikood",
